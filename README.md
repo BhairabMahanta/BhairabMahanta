@@ -20,7 +20,7 @@ Full-stack developer building real-time web platforms, developer tools and AI/Io
 
 | Entry | Record |
 | :--- | :--- |
-| `BM—01` · `SHIPPING`<br/>**[OpenCode Pocket](https://github.com/BhairabMahanta/opencode-pocket)**<br/>[Live app](https://bhairabmahanta.github.io/opencode-pocket/) · [npm](https://www.npmjs.com/package/opencode-pocket) | Chat with your OpenCode agent and get the files it creates on your phone — preview, share and keep offline copies. A one-command plugin plus an installable, offline-first PWA.<br/>`TypeScript` `PWA` |
+| `BM—01` · `SHIPPING`<br/>**[OpenCode Pocket](https://github.com/BhairabMahanta/opencode-pocket)**<br/>[Live app](https://bhairabmahanta.github.io/opencode-pocket/) · [npm](https://www.npmjs.com/package/opencode-pocket) ![npm downloads](https://img.shields.io/npm/dm/opencode-pocket?style=flat-square&label=downloads&color=4f46e5) | Chat with your OpenCode agent and get the files it creates on your phone — preview, share and keep offline copies. A one-command plugin plus an installable, offline-first PWA.<br/>`TypeScript` `PWA` |
 | `BM—02` · `SHIPPED`<br/>**[UrbanXRay — AI Flood Intelligence](https://github.com/BhairabMahanta/Guenark_Collab)** | IoT + ML flood-risk intelligence for urban drains: ESP32 sensors stream telemetry over MQTT, ML microservices score the risk, and a dashboard shows it live. **3rd place, GUenARK 2026 (state & national hackathon).**<br/>`ESP32` `MQTT` `FastAPI` `CNN` `Streamlit` |
 | `BM—03` · `SHIPPING`<br/>**[FCS Arcade](https://bhairabmahanta.github.io/fcs-game-site/)**<br/>[Source](https://github.com/BhairabMahanta/fcs-game-site) | Small browser games built in public by **The Free Code Subculture** — a featured shelf and an open shelf, every game keeping its own theme, zero build step.<br/>`HTML` `CSS` `JavaScript` |
 | `BM—04` · `SHIPPING`<br/>**[akos-archives.in](https://akos-archives.in)** | My portfolio and project archive — case studies for UrbanXRay, Akobot, EcoMitra and more, in a clean minimal interface with fluid WebGL visuals.<br/>`React 19` `Vite` `TypeScript` `Tailwind v4` `PixiJS` |
@@ -62,4 +62,4 @@ Open to internships, freelance work and collaborations — email **[bhairabstudi
   </samp>
 </p>
 
-<p align="center"><sub>Colophon — hand-written Markdown and hand-built SVG. No template, no counters, no clutter. Last edited December 2026.</sub></p>
+<p align="center"><sub>Colophon — hand-written Markdown and hand-built SVG. No template, no bloat, no visitor counter. Last edited December 2026.</sub></p>
